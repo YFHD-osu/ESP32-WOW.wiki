@@ -1,8 +1,7 @@
 ## Introduction
-如果想在外頭達成網路喚醒(Wake on lan)，那勢必要先想辦法進入家中的區域網路。如果選擇將路由器管理介面掛到外網顯然不是個安全的做法，即使掛上去了，也需要路由器支援ARP(Addresses Resolution Protocol)來記憶關機裝置IP所對應之到的MAC位址，和自帶Wol功能來發送封包。而這項專案可以繞過這些限制，讓你在喚醒電腦時有更輕鬆、優雅的體驗。
-
-## How it works
-透過ESP32架設網頁伺服器公布到外網來就收網路喚醒的請求，再由ESP32發送魔術封包來補足路由器的ARP、Wol功能的缺失。
+This project uses ESP32 to setup a web server and handle WOL request from browsers. \
+The main purpose is to make up for the routers that doesn't have ``wake on lan`` or ``arp keep alive`` functions. \
+Last but not least, uses ESP32 to handle web server is a very low power method. So you won't need to worry about the pricey bills.
 
 ## Dynamic Security
 Features:
