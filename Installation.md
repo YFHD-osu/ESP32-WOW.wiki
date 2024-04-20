@@ -50,3 +50,12 @@ How to Encode a SSL certificate ?
 
 # Hardware Setup
 ![Untitled Sketch_bb](https://github.com/YFHD-osu/ESP32-WOW/assets/92370642/fd439193-58c7-461d-87c0-6c18dc9d1e6f)
+
+# Port Forwarding
+> [!WARNING]  
+> Forwarding your IP to the WAN might expose you to DDOS attacks
+
+Almost recent router have Port Forwarding capabilities, and this project will use this method to let WAN device connect to ESP32. \
+Take ZyXEL P880 Router as an example, you need to login and go to ``Advanced Setup -> NAT -> Virtual Servers`` to setup a virtual server.
+![Router backend](https://attach.mobile01.com/attach/201508/mobile01-7cd1a0119fb4587451575308a7af56bb.jpg)
+
