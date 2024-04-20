@@ -24,8 +24,7 @@ In ``ESP32HttpsSever`` library, change line 8 in ``src\HTTPConnection.hpp``
 
 # Configure Server
 1. Clone this repository if you haven't.
-2. Rename ``config.h.example`` to ``config.h`` and copy it into  ``\lib`` folder
-3. Follow instructions in ``config.h`` to complete settings.
+2. Rename ``config.h.example`` to ``config.h`` and follow instructions in it to complete settings.
 
 **Device Section** \
 ``devices`` variable is an list of ``Device`` object, and every ``Device`` object should be initialized like below 
