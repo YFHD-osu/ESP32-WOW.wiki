@@ -1,4 +1,4 @@
-# 1. Install Dependences
+# Install Dependences
 | Title | Description |
 | :---- | :---------- |
 | [u8g2](https://github.com/olikraus/u8g2) | OLED display driver |
@@ -8,26 +8,26 @@
 | [ESP32HttpsSever](https://github.com/fhessel/esp32_https_server) | Web server library |
 | [EasyDDNS](https://github.com/ayushsharma82/EasyDDNS) | Refresh DDNS IP libarary |
 
-#### In ``ESP32Ping`` library, change line 292 to 293 in ``ping.cpp ``
+In ``ESP32Ping`` library, change line 292 to 293 in ``ping.cpp ``
 ```cpp
 // Timeout
   tout.tv_sec = 0; // tout.tv_sec = timeout;
   tout.tv_usec = timeout*1000; //tout.tv_usec = 0;
 ```
 
-#### In ``ESP32HttpsSever`` library, change line 8 in ``src\HTTPConnection.hpp``
+In ``ESP32HttpsSever`` library, change line 8 in ``src\HTTPConnection.hpp``
 ```cpp
 #include <mbedtls/base64.h>
 #include <esp32/sha.h> //#include <hwcrypto/sha.h>
 #include <functional>
 ```
 
-# 2. Configure ESP32 Server Settings
-- Clone this repository if you haven't.
-- Rename ``config.h.example`` to ``config.h`` and copy it into  ``\lib`` folder
-- Follow instructions in ``config.h`` to complete settings.
+# Configure ESP32 Server Settings
+1. Clone this repository if you haven't.
+2. Rename ``config.h.example`` to ``config.h`` and copy it into  ``\lib`` folder
+3. Follow instructions in ``config.h`` to complete settings.
 
-### Device Section
+**Device Section** \
 ``devices`` variable is an list of ``Device`` object, and every ``Device`` object should be initialized like below 
 ```cpp
 Device(ID, IP-ADDRESS, MAC-ADDRESS, DEVICE-NAME, IMAGE-ASSETS, DESCRIPTION)
@@ -41,7 +41,7 @@ Device(ID, IP-ADDRESS, MAC-ADDRESS, DEVICE-NAME, IMAGE-ASSETS, DESCRIPTION)
 | IMAGE-ASSETS | ``String`` | URL to the image as device icon on website |
 | DESCRIPTION | ``String`` | Device description below title on website (Gray out text) |
 
-### WebServer Section
+**WebServer Section** \
 How to Encode a SSL certificate ? 
 1. You need to prepare two SSL certificate files: ``.crt`` and ``.key``. 
 2. Use OpenSSL convert them to ``.DER`` file extension. 
