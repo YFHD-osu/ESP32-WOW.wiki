@@ -22,7 +22,7 @@ In ``ESP32HttpsSever`` library, change line 8 in ``src\HTTPConnection.hpp``
 #include <functional>
 ```
 
-# Configure ESP32 Server Settings
+# Configure Server
 1. Clone this repository if you haven't.
 2. Rename ``config.h.example`` to ``config.h`` and copy it into  ``\lib`` folder
 3. Follow instructions in ``config.h`` to complete settings.
