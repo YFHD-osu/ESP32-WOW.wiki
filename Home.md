@@ -1,6 +1,4 @@
-# Welcome to ESP32 Wake On Wan Wiki
-
-## Project Usage
+## Introduction
 如果想在外頭達成網路喚醒(Wake on lan)，那勢必要先想辦法進入家中的區域網路。如果選擇將路由器管理介面掛到外網顯然不是個安全的做法，即使掛上去了，也需要路由器支援ARP(Addresses Resolution Protocol)來記憶關機裝置IP所對應之到的MAC位址，和自帶Wol功能來發送封包。而這項專案可以繞過這些限制，讓你在喚醒電腦時有更輕鬆、優雅的體驗。
 
 ## How it works
