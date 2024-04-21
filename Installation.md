@@ -8,7 +8,7 @@
 | [ESP32HttpsSever](https://github.com/fhessel/esp32_https_server) | Web server library |
 | [EasyDDNS](https://github.com/ayushsharma82/EasyDDNS) | Refresh DDNS IP libarary |
 
-In ``ESP32Ping`` library, change line 292 to 293 in ``ping.cpp ``
+In ``ESP32Ping`` library, change line 292 to 293 in ``ping.cpp``
 ```cpp
 // Timeout
   tout.tv_sec = 0; // tout.tv_sec = timeout;
@@ -57,4 +57,3 @@ How to Encode a SSL certificate ?
 Almost recent router have Port Forwarding capabilities, and this project will use this method to let WAN device connect to ESP32. \
 Take ZyXEL P880 Router as an example, you need to login and go to ``Advanced Setup -> NAT -> Virtual Servers`` to setup a virtual server.
 ![Router backend](https://attach.mobile01.com/attach/201508/mobile01-7cd1a0119fb4587451575308a7af56bb.jpg)
-
